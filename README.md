@@ -1,2 +1,7 @@
 # SX-Nickel-Alloy-Via-AM-Thanuth
-3D Rosenthal model, normalised processing diagrams and normalised data for single-crystal nickel alloys via additive manufacturing final year research project.
+Repository contents:
+MATLAB normalised processing diagram and central composite design. 
+Three-dimensional Rosenthal thermal model. Literature-derived processing parameters.
+Normalisation calculations and data. 
+
+Generative AI acknowledgement: ChatGPT was used to assist with MATLAB code development.
